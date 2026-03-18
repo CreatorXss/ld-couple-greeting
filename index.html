@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>异地情侣暖心小程序</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app">
+    <h1>🌸 异地情侣暖心小程序</h1>
+
+    <section class="card">
+      <h2>1. 动态问候</h2>
+      <div class="row">
+        <label>你的名字<input id="yourName" placeholder="你" /></label>
+        <label>对方名字<input id="partnerName" placeholder="TA" /></label>
+      </div>
+      <textarea id="greetingInput" placeholder="给对方写一句暖心话" rows="3"></textarea>
+      <button id="sendGreetingBtn">给 TA 发送问候</button>
+      <button id="checkInboundBtn">查看 TA 发送给我的消息</button>
+      <div id="greetingOutput" class="output"></div>
+      <small>发送后不会自动显示历史信息，只有点击“查看 TA 发送给我的消息”时才显示目标消息。</small>
+    </section>
+
+    <section class="card">
+      <h2>2. 记录本（本地存储）</h2>
+      <textarea id="noteInput" placeholder="写下今天的心情、回忆或计划..." rows="4"></textarea>
+      <button id="addNoteBtn">保存日志</button>
+      <button id="clearNotesBtn" class="danger">清空全部</button>
+      <div id="notesList" class="note-list"></div>
+    </section>
+
+    <section class="card">
+      <h2>3. 自动情话（AI 模拟模板）</h2>
+      <div class="row">
+        <label>风格
+          <select id="loveStyle">
+            <option value="sweet">甜蜜</option>
+            <option value="poetic">诗意</option>
+            <option value="fun">搞笑</option>
+          </select>
+        </label>
+        <button id="genLoveLineBtn">生成一句情话</button>
+      </div>
+      <div id="loveLineOutput" class="output"></div>
+    </section>
+
+    <section class="card">
+      <h2>4. 纪念日提醒</h2>
+      <label>纪念日名称<input id="anniversaryName" placeholder="相识日、恋爱日" /></label>
+      <label>日期<input id="anniversaryDate" type="date" /></label>
+      <button id="saveAnniversaryBtn">保存纪念日</button>
+      <div id="anniversaryList" class="note-list"></div>
+      <div id="anniversaryAlert" class="alert"></div>
+    </section>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
